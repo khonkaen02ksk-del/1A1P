@@ -1,0 +1,6 @@
+{
+  "name": "Nong Rue Passport",
+  "description": "ท่องเที่ยวค้นหาเสน่ห์เมืองหนองเรือ สะสมตราประทับครบ 9 ดวง",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
